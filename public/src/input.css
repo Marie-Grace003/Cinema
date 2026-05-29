@@ -1,0 +1,1205 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+<nav class="flex justify-between flex-wrap items-center fixed w-full z-20 top-0 start-0">
+      <!--Logo-->
+      <!--Fin Logo-->
+
+      <!--Navigation-->
+      <!--Fin Navifation-->
+
+      <!--Header CTA-->
+        <div class="w-1/2 xl:w-1/3 flex justify-end items-center">
+          <button id="theme-toggle" type="button" class="text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:focus:ring-gray-700 rounded-lg text-sm p-2.5">
+            <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
+            <svg id="theme-toggle-light-icon" class="hidden w-5 h-5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path></svg>
+          </button> 
+        </div>
+      <!--Fin Header CTA-->
+</nav>
+
+<button data-collapse-toggle="navbar-sticky" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600" aria-controls="navbar-sticky" aria-expanded="false">
+          <span class="sr-only">Open main menu</span>
+          <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+              <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 1h15M1 7h15M1 13h15"/>
+          </svg>
+</button>
+
+<!--
+  <img src="img/1.jpg" alt="La photo sérieuse de monsieur max-w-sm">
+  
+-->
+
+<body class="dark:bg-gray-900 dark:text-white font-body text-black bg-white">
+
+  <header class="container">
+    <!-- Navbar -->
+    <nav class="dark:bg-black bg-blue-300 fixed w-full z-20 top-0 left-0 py-4">
+      <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto px-4">
+        <!-- Logo -->
+        <a href="#" class="flex items-center space-x-3 rtl:space-x-reverse">
+          <img src="img/logo.svg" class="h-10 md:h-12" alt="Logo">
+          <span class="self-center text-xl md:text-2xl font-semibold whitespace-nowrap dark:text-white">Flowbite</span>
+        </a>
+  
+        <!-- Action Buttons (Mobile + Desktop) -->
+        <div class="flex md:order-2 items-center gap-4">
+          <button
+            type="button"
+            class="text-black dark:text-white hover:bg-blue-600 hover:text-white dark:hover:bg-blue-600 px-4 py-2 rounded-full border border-gray-300 dark:border-blue-600 text-sm font-medium">
+            On y va!
+          </button>
+  
+          <!-- Theme Toggle -->
+          <button id="theme-toggle" type="button" class="text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:focus:ring-gray-700 rounded-lg text-sm p-2.5">
+            <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+              <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
+            </svg>
+            <svg id="theme-toggle-light-icon" class="hidden w-5 h-5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+              <path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path>
+            </svg>
+          </button>
+  
+          <!-- Mobile Menu Toggle -->
+          <button
+            data-collapse-toggle="navbar-sticky"
+            type="button"
+            class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100 dark:text-gray-400 dark:hover:bg-gray-700">
+            <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+              <path stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M1 1h15M1 7h15M1 13h15"/>
+            </svg>
+          </button>
+        </div>
+  
+        <!-- Menu Items -->
+        <div class="hidden md:flex md:items-center md:w-auto md:order-1" id="navbar-sticky">
+          <ul class="flex flex-col md:flex-row gap-4 text-sm font-medium">
+            <li><a href="index.html" class="py-2 px-3 md:p-0 text-gray-900 hover:text-blue-700 dark:text-white dark:hover:text-blue-500">Accueil</a></li>
+            <li><a href="#" class="py-2 px-3 md:p-0 text-gray-900 hover:text-blue-700 dark:text-white dark:hover:text-blue-500">À propos</a></li>
+            <li><a href="#" class="py-2 px-3 md:p-0 text-gray-900 hover:text-blue-700 dark:text-white dark:hover:text-blue-500">Services</a></li>
+            <li><a href="#" class="py-2 px-3 md:p-0 text-gray-900 hover:text-blue-700 dark:text-white dark:hover:text-blue-500">Portfolios</a></li>
+            <li><a href="#" class="py-2 px-3 md:p-0 text-gray-900 hover:text-blue-700 dark:text-white dark:hover:text-blue-500">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  
+
+  <!-- Hero Section -->
+  <section class="mt-36 bg-white dark:bg-gray-900 px-4 mb-36">
+    <div class="container mx-auto grid grid-cols-1 md:grid-cols-10 gap-10 items-center">
+      <!-- Texte principal -->
+      <div class="col-span-6 md:text-left">
+        <h1 class="font-bold text-4xl">Je suis Mardoché N'GORAN</h1>
+        <p class="font-bold text-5xl md:text-6xl mt-6 leading-tight bg-gradient-to-r from-blue-400 via-blue-600 to-blue-800 bg-clip-text text-transparent dark:from-blue-800 dark:via-blue-500 dark:to-blue-400">
+          Développeur web de niveau supérieur.
+        </p>
+        <p class="mt-6 text-lg md:text-xl text-gray-700 dark:text-white">
+          Mon objectif ? Simplifier l’expérience utilisateur en <br class="hidden md:block"> créant des solutions fiables et inspirantes, conçues <br class="hidden md:block"> pour avoir un impact global.
+        </p>
+
+        <div class="container flex flex-wrap mt-10 gap-4">
+          <button
+            type="button"
+            class="text-blue-500 dark:text-white hover:bg-blue-500 hover:text-white dark:hover:bg-blue-500 px-8 py-4 rounded-full border border-blue-500 dark:border-blue-500 text-sm font-medium flex">
+            Télécharger CV
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-download" viewBox="0 0 16 16">
+              <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5"/>
+              <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z"/>
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            class="text-black dark:text-white hover:bg-blue-500 hover:text-white dark:hover:bg-blue-500 px-4 py-4 rounded-full border border-gray-300 dark:border-blue-500 text-sm font-medium flex">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-twitter" viewBox="0 0 16 16">
+              <path d="M5.026 15c6.038 0 9.341-5.003 9.341-9.334q.002-.211-.006-.422A6.7 6.7 0 0 0 16 3.542a6.7 6.7 0 0 1-1.889.518 3.3 3.3 0 0 0 1.447-1.817 6.5 6.5 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.32 9.32 0 0 1-6.767-3.429 3.29 3.29 0 0 0 1.018 4.382A3.3 3.3 0 0 1 .64 6.575v.045a3.29 3.29 0 0 0 2.632 3.218 3.2 3.2 0 0 1-.865.115 3 3 0 0 1-.614-.057 3.28 3.28 0 0 0 3.067 2.277A6.6 6.6 0 0 1 .78 13.58a6 6 0 0 1-.78-.045A9.34 9.34 0 0 0 5.026 15"/>
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            class="text-black dark:text-white hover:bg-blue-500 hover:text-white dark:hover:bg-blue-500 px-4 py-4 rounded-full border border-gray-300 dark:border-blue-500 text-sm font-medium flex">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-globe2" viewBox="0 0 16 16">
+              <path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m7.5-6.923c-.67.204-1.335.82-1.887 1.855q-.215.403-.395.872c.705.157 1.472.257 2.282.287zM4.249 3.539q.214-.577.481-1.078a7 7 0 0 1 .597-.933A7 7 0 0 0 3.051 3.05q.544.277 1.198.49zM3.509 7.5c.036-1.07.188-2.087.436-3.008a9 9 0 0 1-1.565-.667A6.96 6.96 0 0 0 1.018 7.5zm1.4-2.741a12.3 12.3 0 0 0-.4 2.741H7.5V5.091c-.91-.03-1.783-.145-2.591-.332M8.5 5.09V7.5h2.99a12.3 12.3 0 0 0-.399-2.741c-.808.187-1.681.301-2.591.332zM4.51 8.5c.035.987.176 1.914.399 2.741A13.6 13.6 0 0 1 7.5 10.91V8.5zm3.99 0v2.409c.91.03 1.783.145 2.591.332.223-.827.364-1.754.4-2.741zm-3.282 3.696q.18.469.395.872c.552 1.035 1.218 1.65 1.887 1.855V11.91c-.81.03-1.577.13-2.282.287zm.11 2.276a7 7 0 0 1-.598-.933 9 9 0 0 1-.481-1.079 8.4 8.4 0 0 0-1.198.49 7 7 0 0 0 2.276 1.522zm-1.383-2.964A13.4 13.4 0 0 1 3.508 8.5h-2.49a6.96 6.96 0 0 0 1.362 3.675c.47-.258.995-.482 1.565-.667m6.728 2.964a7 7 0 0 0 2.275-1.521 8.4 8.4 0 0 0-1.197-.49 9 9 0 0 1-.481 1.078 7 7 0 0 1-.597.933M8.5 11.909v3.014c.67-.204 1.335-.82 1.887-1.855q.216-.403.395-.872A12.6 12.6 0 0 0 8.5 11.91zm3.555-.401c.57.185 1.095.409 1.565.667A6.96 6.96 0 0 0 14.982 8.5h-2.49a13.4 13.4 0 0 1-.437 3.008M14.982 7.5a6.96 6.96 0 0 0-1.362-3.675c-.47.258-.995.482-1.565.667.248.92.4 1.938.437 3.008zM11.27 2.461q.266.502.482 1.078a8.4 8.4 0 0 0 1.196-.49 7 7 0 0 0-2.275-1.52c.218.283.418.597.597.932m-.488 1.343a8 8 0 0 0-.395-.872C9.835 1.897 9.17 1.282 8.5 1.077V4.09c.81-.03 1.577-.13 2.282-.287z"/>
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            class="text-black dark:text-white hover:bg-blue-500 hover:text-white dark:hover:bg-blue-500 px-4 py-4 rounded-full border border-gray-300 dark:border-blue-500 text-sm font-medium flex">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-linkedin" viewBox="0 0 16 16">
+              <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/>
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            class="text-black dark:text-white hover:bg-blue-500 hover:text-white dark:hover:bg-blue-500 px-4 py-4 rounded-full border border-gray-300 dark:border-blue-500 text-sm font-medium flex">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-github" viewBox="0 0 16 16">
+              <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/>
+            </svg>
+          </button>
+        </div>
+    </div>
+
+    <div class="col-span-4 flex justify-center">
+      <img
+        class="w-full max-w-none md:max-w-[70%] lg:max-w-[65%] xl:max-w-[60%] 2xl:max-w-[55%] min-w-[300px] h-auto shadow-2xl shadow-gray-400 rounded-3xl rotate-3 hover:rotate-0 transition duration-700"
+        src="img/1 copie.jpg"
+        alt="La photo sérieuse de monsieur">
+    </div>
+    
+  </section>
+
+  <section class="mt-36 pt-24 mb-16">
+
+    <!-- Conteneur des compteurs -->
+    <div class="counter-container grid gap-y-8 gap-x-6 text-center px-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-x-8">
+      <div>
+        <span class="counter text-5xl sm:text-6xl font-bold text-blue-500 dark:text-blue-500" data-target="10">0</span>
+        <p class="text-base sm:text-lg text-blue-600 dark:text-blue-600">Années d'expérience</p>
+      </div>
+
+      <div>
+        <span class="counter text-5xl sm:text-6xl font-bold text-blue-500 dark:text-blue-500" data-target="150">0</span>
+        <p class="text-base sm:text-lg text-blue-600 dark:text-blue-600">Projets réalisés</p>
+      </div>
+
+      <div>
+        <span class="counter text-5xl sm:text-6xl font-bold text-blue-500 dark:text-blue-500" data-target="1500">0</span>
+        <p class="text-base sm:text-lg text-blue-600 dark:text-blue-600">Clients conquis</p>
+      </div>
+
+      <div>
+        <span id="success-rate" class="counter text-5xl sm:text-6xl font-bold text-blue-500 dark:text-blue-500" data-target="91">0</span>
+        <p class="text-base sm:text-lg text-blue-600 dark:text-blue-600">Taux de réussite</p>
+      </div>
+    </div>
+
+  </section>
+  
+  <section class="bg-blue-50 pt-24 pb-20 dark:bg-black">
+    <div class="relative mx-auto max-w-4xl">
+      <h2 class="text-center mb-8 font-bold text-5xl md:text-6xl mt-6 leading-tight bg-gradient-to-r from-blue-400 via-blue-600 to-blue-800 bg-clip-text text-transparent dark:from-blue-800 dark:via-blue-500 dark:to-blue-400">La qualité de mes services</h2>
+      <p class="text-center max-w-md sm:max-w-lg mx-auto text-base sm:text-lg text-gray-700 mb-6 sm:mb-8 dark:text-white leading-relaxed">
+        Nous mettons vos idées et vos souhaits dans un projet Web unique qui vous inspire, vous et vos clients.
+      </p>      
+    
+      <div class="relative">
+        <!-- Surbrillance (animée via JS) -->
+        <div
+          class="highlight absolute inset-0 h-[72px] sm:h-[80px] bg-gradient-to-r from-blue-500 to-blue-700 rounded-lg transition-transform duration-300 ease-in-out"
+        ></div>
+    
+        <!-- Liste des services -->
+        <ul class="relative z-10 grid gap-4 sm:gap-6">
+          <li class="group flex items-center p-4 sm:p-6 bg-white dark:bg-gray-950 rounded-lg shadow hover:shadow-lg transition-all duration-300">
+            <span
+              class="mr-4 flex h-10 w-10 items-center justify-center bg-blue-500 text-white text-lg font-bold rounded-full shadow-inner"
+            >
+              01
+            </span>
+            <div class="flex-1">
+              <h3 class="text-lg sm:text-xl font-bold text-gray-800 group-hover:text-blue-700 dark:text-white">Responsive Design</h3>
+              <p class="text-sm sm:text-base text-gray-500 group-hover:text-gray-700 dark:group-hover:text-gray-100 dark:text-gray-400">
+                Assurez-vous que votre site Web s'affiche parfaitement sur n'importe quel appareil, avec des mises en page qui s'adaptent parfaitement.
+              </p>
+            </div>
+            <span class="ml-4 text-gray-400 group-hover:text-blue-700 text-xl">
+              &#8594;
+            </span>
+          </li>
+    
+          <li class="group flex items-center p-4 sm:p-6 bg-white dark:bg-gray-950 rounded-lg shadow hover:shadow-lg transition-all duration-300">
+            <span
+              class="mr-4 flex h-10 w-10 items-center justify-center bg-blue-500 text-white text-lg font-bold rounded-full shadow-inner"
+            >
+              02
+            </span>
+            <div class="flex-1">
+              <h3 class="text-lg sm:text-xl font-bold text-gray-800 group-hover:text-blue-700 dark:text-white">CMS Development</h3>
+              <p class="text-sm sm:text-base text-gray-500 group-hover:text-gray-700 dark:group-hover:text-gray-100 dark:text-gray-400">
+                Mettez en place des solutions CMS conviviales comme WordPress ou des systèmes personnalisés.
+              </p>
+            </div>
+            <span class="ml-4 text-gray-400 group-hover:text-blue-700 text-xl">
+              &#8594;
+            </span>
+          </li>
+    
+          <li class="group flex items-center p-4 sm:p-6 bg-white dark:bg-gray-950 rounded-lg shadow hover:shadow-lg transition-all duration-300">
+            <span
+              class="mr-4 flex h-10 w-10 items-center justify-center bg-blue-500 text-white text-lg font-bold rounded-full shadow-inner"
+            >
+              03
+            </span>
+            <div class="flex-1">
+              <h3 class="text-lg sm:text-xl font-bold text-gray-800 group-hover:text-blue-700 dark:text-white">Applications Web et Mobile</h3>
+              <p class="text-sm sm:text-base text-gray-500 group-hover:text-gray-700 dark:group-hover:text-gray-100 dark:text-gray-400">
+                Créez et mettez en place des applications esthétique, dynamique avec une superbe ergonomie.
+              </p>
+            </div>
+            <span class="ml-4 text-gray-400 group-hover:text-blue-700 text-xl">
+              &#8594;
+            </span>
+          </li>
+    
+          <li class="group flex items-center p-4 sm:p-6 bg-white dark:bg-gray-950 rounded-lg shadow hover:shadow-lg transition-all duration-300">
+            <span
+              class="mr-4 flex h-10 w-10 items-center justify-center bg-blue-500 text-white text-lg font-bold rounded-full shadow-inner"
+            >
+              04
+            </span>
+            <div class="flex-1">
+              <h3 class="text-lg sm:text-xl font-bold text-gray-800 group-hover:text-blue-700 dark:text-white">Refonte de site web</h3>
+              <p class="text-sm sm:text-base text-gray-500 group-hover:text-gray-700 dark:group-hover:text-gray-100 dark:text-gray-400">
+                Actualisez votre site Web obsolète avec des designs modernes, attrayants et responsive.
+              </p>
+            </div>
+            <span class="ml-4 text-gray-400 group-hover:text-blue-700 text-xl">
+              &#8594;
+            </span>
+          </li>
+        </ul>
+      </div>
+    </div>
+    
+    
+  </section>
+  
+  <section class="pb-20 pt-16">
+    <div class="relative mx-auto max-w-4xl">
+      <h2 class="text-center mb-8 font-bold text-5xl md:text-6xl mt-6 leading-tight bg-gradient-to-r from-blue-400 via-blue-600 to-blue-800 bg-clip-text text-transparent dark:from-blue-800 dark:via-blue-500 dark:to-blue-400">Mes travaux récents</h2>
+      <p class="text-center md:text-xl sm:max-w-lg mx-auto text-base sm:text-lg text-gray-700 mb-6 sm:mb-8 dark:text-white leading-relaxed">
+        Nous mettons vos idées et donc vos souhaits sous la forme d'un projet web unique qui vous inspire, vous et vos clients.
+      </p> 
+      
+      <div class="container mx-auto p-4">
+        <!-- Mini Menu -->
+        <div class="flex justify-center space-x-4 mb-6">
+          <button
+            class="category-button px-4 py-2 bg-gray-200 text-gray-800 rounded-md hover:bg-blue-500 hover:text-white active:bg-blue-600 active:text-white transition"
+            data-category="tout"
+          >
+            Tout
+          </button>
+          <button
+            class="category-button px-4 py-2 bg-gray-200 text-gray-800 rounded-md hover:bg-blue-500 hover:text-white active:bg-blue-600 active:text-white transition"
+            data-category="site"
+          >
+            Sites
+          </button>
+          <button
+            class="category-button px-4 py-2 bg-gray-200 text-gray-800 rounded-md hover:bg-blue-500 hover:text-white active:bg-blue-600 active:text-white transition"
+            data-category="app"
+          >
+            Apps web & mobile
+          </button>
+          <button
+            class="category-button px-4 py-2 bg-gray-200 text-gray-800 rounded-md hover:bg-blue-500 hover:text-white active:bg-blue-600 active:text-white transition"
+            data-category="commerce"
+          >
+            E-commerce
+          </button>
+        </div>
+      
+        <!-- Portfolio Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-16">
+          <!-- Card 1 -->
+          <div class="card" data-category="app">
+            <div class="relative group">
+              <img
+                src="img/Capture d’écran 2024-11-18 à 02.06.07.png"
+                alt="Projet"
+                class="w-full h-auto object-cover rounded-lg"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-blue-500 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end p-4 rounded-lg"
+              >
+                <div>
+                  <h3 class="text-white text-xl font-semibold">Ediqia</h3>
+                  <p class="text-white text-sm">
+                    Projet de précision et d'information
+                  </p>
+                  <a
+                    href="http://www.ediqia.com"
+                    target="_blank"
+                    class="text-white underline decoration-blue-800 font-bold"
+                    >Voir le projet</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="card" data-category="site">
+            <div class="relative group">
+              <img
+                src="img/card2.png"
+                alt="Projet"
+                class="w-full h-auto object-cover rounded-lg"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-blue-500 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end p-4 rounded-lg"
+              >
+                <div>
+                  <h3 class="text-white text-xl font-semibold">Atrê</h3>
+                  <p class="text-white text-sm">
+                    Projet de précision et d'information
+                  </p>
+                  <a
+                    href="http://www.ediqia.com"
+                    target="_blank"
+                    class="text-white underline decoration-blue-800 font-bold"
+                    >Voir le projet</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="card" data-category="app">
+            <div class="relative group">
+              <img
+                src="img/card3.png"
+                alt="Projet"
+                class="w-full h-auto object-cover rounded-lg"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-blue-500 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end p-4 rounded-lg"
+              >
+                <div>
+                  <h3 class="text-white text-xl font-semibold">Siloë School Connect</h3>
+                  <p class="text-white text-sm">
+                    Projet de précision et d'information
+                  </p>
+                  <a
+                    href="http://www.ediqia.com"
+                    target="_blank"
+                    class="text-white underline decoration-blue-800 font-bold"
+                    >Voir le projet</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+      
+          <!-- Card 4 -->
+          <div class="card" data-category="commerce">
+            <div class="relative group">
+              <img
+                src="img/card4.png"
+                alt="Projet"
+                class="w-full h-auto object-cover rounded-lg"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-blue-500 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end p-4 rounded-lg"
+              >
+                <div>
+                  <h3 class="text-white text-xl font-semibold">Tounzouet</h3>
+                  <p class="text-white text-sm">
+                    Projet de précision et d'information
+                  </p>
+                  <a
+                    href="http://www.ediqia.com"
+                    target="_blank"
+                    class="text-white underline decoration-blue-800 font-bold"
+                    >Voir le projet</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="card" data-category="app">
+            <div class="relative group">
+              <img
+                src="img/card5.png"
+                alt="Projet"
+                class="w-full h-auto object-cover rounded-lg"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-blue-500 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end p-4 rounded-lg"
+              >
+                <div>
+                  <h3 class="text-white text-xl font-semibold">SIG Ciamel</h3>
+                  <p class="text-white text-sm">
+                    Projet de précision et d'information
+                  </p>
+                  <a
+                    href="http://www.ediqia.com"
+                    target="_blank"
+                    class="text-white underline decoration-blue-800 font-bold"
+                    >Voir le projet</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="card" data-category="app">
+            <div class="relative group">
+              <img
+                src="img/card6.png"
+                alt="Projet"
+                class="w-full h-auto object-cover rounded-lg"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-blue-500 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end p-4 rounded-lg"
+              >
+                <div>
+                  <h3 class="text-white text-xl font-semibold">2EFTV</h3>
+                  <p class="text-white text-sm">
+                    Projet de précision et d'information
+                  </p>
+                  <a
+                    href="http://www.ediqia.com"
+                    target="_blank"
+                    class="text-white underline decoration-blue-800 font-bold"
+                    >Voir le projet</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 7 -->
+          <div class="card" data-category="commerce">
+            <div class="relative group">
+              <img
+                src="img/card7.png"
+                alt="Projet"
+                class="w-full h-auto object-cover rounded-lg"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-blue-500 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end p-4 rounded-lg"
+              >
+                <div>
+                  <h3 class="text-white text-xl font-semibold">Palais de la nature</h3>
+                  <p class="text-white text-sm">
+                    Projet de précision et d'information
+                  </p>
+                  <a
+                    href="http://www.ediqia.com"
+                    target="_blank"
+                    class="text-white underline decoration-blue-800 font-bold"
+                    >Voir le projet</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 8 -->
+          <div class="card" data-category="commerce">
+            <div class="relative group">
+              <img
+                src="img/card8.png"
+                alt="Projet"
+                class="w-full h-auto object-cover rounded-lg"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-blue-500 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end p-4 rounded-lg"
+              >
+                <div>
+                  <h3 class="text-white text-xl font-semibold">Bezo</h3>
+                  <p class="text-white text-sm">
+                    Projet de précision et d'information
+                  </p>
+                  <a
+                    href="http://www.ediqia.com"
+                    target="_blank"
+                    class="text-white underline decoration-blue-800 font-bold"
+                    >Voir le projet</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 9 -->
+          <div class="card" data-category="site">
+            <div class="relative group">
+              <img
+                src="img/card9.png"
+                alt="Projet"
+                class="w-full h-auto object-cover rounded-lg"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-blue-500 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end p-4 rounded-lg"
+              >
+                <div>
+                  <h3 class="text-white text-xl font-semibold">Atrê Immobilier</h3>
+                  <p class="text-white text-sm">
+                    Projet de précision et d'information
+                  </p>
+                  <a
+                    href="http://www.ediqia.com"
+                    target="_blank"
+                    class="text-white underline decoration-blue-800 font-bold"
+                    >Voir le projet</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 10 -->
+          <div class="card" data-category="site">
+            <div class="relative group">
+              <img
+                src="img/card10.png"
+                alt="Projet"
+                class="w-full h-auto object-cover rounded-lg"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-blue-500 to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end p-4 rounded-lg"
+              >
+                <div>
+                  <h3 class="text-white text-xl font-semibold">Crowndfunding CCI-TCI</h3>
+                  <p class="text-white text-sm">
+                    Projet de précision et d'information
+                  </p>
+                  <a
+                    href="http://www.ediqia.com"
+                    target="_blank"
+                    class="text-white underline decoration-blue-800 font-bold"
+                    >Voir le projet</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+      
+        </div>
+      </div>
+
+    </div>
+  </section>
+  
+  <section class="bg-blue-50 dark:bg-black pt-6 pb-6">
+    <div class="relative mx-auto max-w-4xl">
+ 
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-10 mt-16">
+        <div>
+          <div class="flex items-center space-x-2">
+            <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" style="color: rgb(34, 34, 231);" fill="currentColor" class="bi bi-person-gear" viewBox="0 0 16 16">
+              <path d="M11 5a3 3 0 1 1-6 0 3 3 0 0 1 6 0M8 7a2 2 0 1 0 0-4 2 2 0 0 0 0 4m.256 7a4.5 4.5 0 0 1-.229-1.004H3c.001-.246.154-.986.832-1.664C4.484 10.68 5.711 10 8 10q.39 0 .74.025c.226-.341.496-.65.804-.918Q8.844 9.002 8 9c-5 0-6 3-6 4s1 1 1 1zm3.63-4.54c.18-.613 1.048-.613 1.229 0l.043.148a.64.64 0 0 0 .921.382l.136-.074c.561-.306 1.175.308.87.869l-.075.136a.64.64 0 0 0 .382.92l.149.045c.612.18.612 1.048 0 1.229l-.15.043a.64.64 0 0 0-.38.921l.074.136c.305.561-.309 1.175-.87.87l-.136-.075a.64.64 0 0 0-.92.382l-.045.149c-.18.612-1.048.612-1.229 0l-.043-.15a.64.64 0 0 0-.921-.38l-.136.074c-.561.305-1.175-.309-.87-.87l.075-.136a.64.64 0 0 0-.382-.92l-.148-.045c-.613-.18-.613-1.048 0-1.229l.148-.043a.64.64 0 0 0 .382-.921l-.074-.136c-.306-.561.308-1.175.869-.87l.136.075a.64.64 0 0 0 .92-.382zM14 12.5a1.5 1.5 0 1 0-3 0 1.5 1.5 0 0 0 3 0"/>
+            </svg>
+            <h2 class="text-center mb-8 font-bold text-2xl md:text-3xl mt-6 leading-tight bg-gradient-to-r from-blue-400 via-blue-600 to-blue-800 bg-clip-text text-transparent dark:from-blue-800 dark:via-blue-500 dark:to-blue-400">
+              Mon expérience
+            </h2>
+          </div>
+
+
+          <span class="block max-w-sm p-6 group transition duration-300 bg-white border border-gray-200 rounded-lg shadow hover:bg-blue-200 dark:bg-gray-800 dark:border-gray-700 dark:hover:bg-blue-300">
+
+            <h5 class="mb-2 text-2xl font-bold tracking-tight text-blue-700 dark:text-blue-700">Noteworthy technology acquisitions 2021</h5>
+            <p class="font-normal text-gray-700 dark:text-gray-400 group-hover:text-white transition duration-300">Here are the biggest enterprise technology acquisitions of 2021 so far, in reverse chronological order.</p>
+          </span>
+
+          <span class="block mt-10 max-w-sm p-6 group transition duration-300 bg-white border border-gray-200 rounded-lg shadow hover:bg-blue-200 dark:bg-gray-800 dark:border-gray-700 dark:hover:bg-blue-300">
+
+            <h5 class="mb-2 text-2xl font-bold tracking-tight text-blue-700 dark:text-blue-700">Noteworthy technology acquisitions 2021</h5>
+            <p class="font-normal text-gray-700 dark:text-gray-400 group-hover:text-white transition duration-300">Here are the biggest enterprise technology acquisitions of 2021 so far, in reverse chronological order.</p>
+          </span>
+
+          <span class="block mt-10 max-w-sm p-6 group transition duration-300 bg-white border border-gray-200 rounded-lg shadow hover:bg-blue-200 dark:bg-gray-800 dark:border-gray-700 dark:hover:bg-blue-300">
+
+            <h5 class="mb-2 text-2xl font-bold tracking-tight text-blue-700 dark:text-blue-700">Noteworthy technology acquisitions 2021</h5>
+            <p class="font-normal text-gray-700 dark:text-gray-400 group-hover:text-white transition duration-300">Here are the biggest enterprise technology acquisitions of 2021 so far, in reverse chronological order.</p>
+          </span>
+  
+        </div>
+        
+
+        <div>
+          <div class="flex items-center space-x-2">
+            <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" style="color: rgb(34, 34, 231);" fill="currentColor" class="bi bi-mortarboard-fill" viewBox="0 0 16 16">
+              <path d="M8.211 2.047a.5.5 0 0 0-.422 0l-7.5 3.5a.5.5 0 0 0 .025.917l7.5 3a.5.5 0 0 0 .372 0L14 7.14V13a1 1 0 0 0-1 1v2h3v-2a1 1 0 0 0-1-1V6.739l.686-.275a.5.5 0 0 0 .025-.917z"/>
+              <path d="M4.176 9.032a.5.5 0 0 0-.656.327l-.5 1.7a.5.5 0 0 0 .294.605l4.5 1.8a.5.5 0 0 0 .372 0l4.5-1.8a.5.5 0 0 0 .294-.605l-.5-1.7a.5.5 0 0 0-.656-.327L8 10.466z"/>
+            </svg>
+            <h2 class="text-center mb-8 font-bold text-2xl md:text-3xl mt-6 leading-tight bg-gradient-to-r from-blue-400 via-blue-600 to-blue-800 bg-clip-text text-transparent dark:from-blue-800 dark:via-blue-500 dark:to-blue-400">
+              Mes diplômes
+            </h2>
+          </div>
+
+          <span class="block max-w-sm p-6 group transition duration-300 bg-white border border-gray-200 rounded-lg shadow hover:bg-blue-200 dark:bg-gray-800 dark:border-gray-700 dark:hover:bg-blue-300">
+
+            <h5 class="mb-2 text-2xl font-bold tracking-tight text-blue-700 dark:text-blue-700">Noteworthy technology acquisitions 2021</h5>
+            <p class="font-normal text-gray-700 dark:text-gray-400 group-hover:text-white transition duration-300">Here are the biggest enterprise technology acquisitions of 2021 so far, in reverse chronological order.</p>
+          </span>
+
+          <span class="block mt-10 max-w-sm p-6 group transition duration-300 bg-white border border-gray-200 rounded-lg shadow hover:bg-blue-200 dark:bg-gray-800 dark:border-gray-700 dark:hover:bg-blue-300">
+
+            <h5 class="mb-2 text-2xl font-bold tracking-tight text-blue-700 dark:text-blue-700">Noteworthy technology acquisitions 2021</h5>
+            <p class="font-normal text-gray-700 dark:text-gray-400 group-hover:text-white transition duration-300">Here are the biggest enterprise technology acquisitions of 2021 so far, in reverse chronological order.</p>
+          </span>
+
+          <span class="block mt-10 max-w-sm p-6 group transition duration-300 bg-white border border-gray-200 rounded-lg shadow hover:bg-blue-200 dark:bg-gray-800 dark:border-gray-700 dark:hover:bg-blue-300">
+
+            <h5 class="mb-2 text-2xl font-bold tracking-tight text-blue-700 dark:text-blue-700">Noteworthy technology acquisitions 2021</h5>
+            <p class="font-normal text-gray-700 dark:text-gray-400 group-hover:text-white transition duration-300">Here are the biggest enterprise technology acquisitions of 2021 so far, in reverse chronological order.</p>
+          </span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  
+  <section class="pt-16 bg-white dark:bg-gray-900 pb-10">
+    <div class="text-center">
+      <h2 class="mb-16 font-bold text-5xl md:text-6xl mt-6 leading-tight bg-gradient-to-r from-blue-400 via-blue-600 to-blue-800 bg-clip-text text-transparent dark:from-blue-800 dark:via-blue-500 dark:to-blue-400">
+        Mes compétences
+      </h2>
+    </div>
+  
+    <!-- Carousel Container -->
+    <div class="relative overflow-hidden">
+      <!-- Slides Wrapper -->
+      <div id="slider" class="flex transition-transform duration-700 ease-out">
+
+        <!-- Slide 3 jumeau-->
+        <div class="flex-shrink-0 w-full px-6 md:px-16 lg:px-24">
+          <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
+
+            <div class="group relative bg-gray-200 rounded-lg p-6 hover:bg-blue-600 transition-all">
+              <div class="flex flex-col items-center">
+                <img src="https://img.icons8.com/fluency/48/vuejs.png" alt="vuejs" class="h-16 w-16 group-hover:filter group-hover:brightness-75">
+                <p class="mt-4 text-gray-800 group-hover:text-white text-lg font-bold">79%</p>
+                <p class="text-sm text-gray-600 group-hover:text-white mt-1">VueJS</p>
+              </div>
+            </div>
+
+            <div class="group relative bg-gray-200 rounded-lg p-6 hover:bg-blue-600 transition-all">
+              <div class="flex flex-col items-center">
+                <img src="https://img.icons8.com/fluency/48/vuejs.png" alt="vuejs" class="h-16 w-16 group-hover:filter group-hover:brightness-75">
+                <p class="mt-4 text-gray-800 group-hover:text-white text-lg font-bold">79%</p>
+                <p class="text-sm text-gray-600 group-hover:text-white mt-1">VueJS</p>
+              </div>
+            </div>
+
+            <div class="group relative bg-gray-200 rounded-lg p-6 hover:bg-blue-600 transition-all">
+              <div class="flex flex-col items-center">
+                <img src="https://img.icons8.com/fluency/48/vuejs.png" alt="vuejs" class="h-16 w-16 group-hover:filter group-hover:brightness-75">
+                <p class="mt-4 text-gray-800 group-hover:text-white text-lg font-bold">79%</p>
+                <p class="text-sm text-gray-600 group-hover:text-white mt-1">VueJS</p>
+              </div>
+            </div>
+
+            <div class="group relative bg-gray-200 rounded-lg p-6 hover:bg-blue-600 transition-all">
+              <div class="flex flex-col items-center">
+                <img src="https://img.icons8.com/fluency/48/vuejs.png" alt="vuejs" class="h-16 w-16 group-hover:filter group-hover:brightness-75">
+                <p class="mt-4 text-gray-800 group-hover:text-white text-lg font-bold">79%</p>
+                <p class="text-sm text-gray-600 group-hover:text-white mt-1">VueJS</p>
+              </div>
+            </div>
+
+            <div class="group relative bg-gray-200 rounded-lg p-6 hover:bg-blue-600 transition-all">
+              <div class="flex flex-col items-center">
+                <img src="https://img.icons8.com/fluency/48/vuejs.png" alt="vuejs" class="h-16 w-16 group-hover:filter group-hover:brightness-75">
+                <p class="mt-4 text-gray-800 group-hover:text-white text-lg font-bold">79%</p>
+                <p class="text-sm text-gray-600 group-hover:text-white mt-1">VueJS</p>
+              </div>
+            </div>
+
+            <div class="group relative bg-gray-200 rounded-lg p-6 hover:bg-blue-600 transition-all">
+              <div class="flex flex-col items-center">
+                <img src="https://img.icons8.com/fluency/48/vuejs.png" alt="vuejs" class="h-16 w-16 group-hover:filter group-hover:brightness-75">
+                <p class="mt-4 text-gray-800 group-hover:text-white text-lg font-bold">79%</p>
+                <p class="text-sm text-gray-600 group-hover:text-white mt-1">VueJS</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        
+        <!-- Slide 1 -->
+        <div class="flex-shrink-0 w-full px-6 md:px-16 lg:px-24">
+          <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
+
+            <div class="group relative bg-gray-200 rounded-lg p-6 hover:bg-blue-600 transition-all">
+              <div class="flex flex-col items-center">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" 
+                     alt="HTML Icon" class="h-16 w-16">
+                <p class="mt-4 text-gray-800 text-lg font-bold group-hover:text-white">95%</p>
+                <p class="text-sm text-gray-600 mt-1 group-hover:text-white">HTML</p>
+              </div>
+            </div>
+  
+            <div class="group relative bg-gray-200 rounded-lg p-6 hover:bg-blue-600 transition-all">
+              <div class="flex flex-col items-center">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/CSS3_logo_and_wordmark.svg" 
+                     alt="CSS Icon" class="h-16 w-16 group-hover:filter group-hover:brightness-75">
+                <p class="mt-4 text-gray-800 group-hover:text-white text-lg font-bold">88%</p>
+                <p class="text-sm text-gray-600 group-hover:text-white mt-1">CSS3</p>
+              </div>
+            </div>
+  
+            <div class="group relative bg-gray-200 rounded-lg p-6 hover:bg-blue-600 transition-all">
+              <div class="flex flex-col items-center">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png" 
+                     alt="JS Icon" class="h-16 w-16 group-hover:filter group-hover:brightness-75">
+                <p class="mt-4 text-gray-800 group-hover:text-white text-lg font-bold">90%</p>
+                <p class="text-sm text-gray-600 group-hover:text-white mt-1">JavaScript</p>
+              </div>
+            </div>
+
+            <div class="group relative bg-gray-200 rounded-lg p-6 hover:bg-blue-600 transition-all">
+              <div class="flex flex-col items-center">
+                <img src="https://img.icons8.com/dusk/64/php-logo.png"
+                     alt="PHP Icon" class="h-16 w-16 group-hover:filter group-hover:brightness-75">
+                <p class="mt-4 text-gray-800 group-hover:text-white text-lg font-bold">75%</p>
+                <p class="text-sm text-gray-600 group-hover:text-white mt-1">PHP</p>
+              </div>
+            </div>
+
+            <div class="group relative bg-gray-200 rounded-lg p-6 hover:bg-blue-600 transition-all">
+              <div class="flex flex-col items-center">
+                <img src="https://img.icons8.com/color/48/tailwind_css.png" alt="tailwind_css" class="h-16 w-16 group-hover:filter group-hover:brightness-75">
+                <p class="mt-4 text-gray-800 group-hover:text-white text-lg font-bold">90%</p>
+                <p class="text-sm text-gray-600 group-hover:text-white mt-1">TailWind CSS</p>
+              </div>
+            </div>
+
+            <div class="group relative bg-gray-200 rounded-lg p-6 hover:bg-blue-600 transition-all">
+              <div class="flex flex-col items-center">
+                <img src="https://img.icons8.com/color/48/wordpress.png" alt="wordpress" class="h-16 w-16 group-hover:filter group-hover:brightness-75">
+                <p class="mt-4 text-gray-800 group-hover:text-white text-lg font-bold">80%</p>
+                <p class="text-sm text-gray-600 group-hover:text-white mt-1">Wordpress</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+  
+        <!-- Slide 2-->
+        <div class="flex-shrink-0 w-full px-6 md:px-16 lg:px-24">
+          <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
+
+            <div class="group relative bg-gray-200 rounded-lg p-6 hover:bg-blue-600 transition-all">
+              <div class="flex flex-col items-center">
+                <img src="https://img.icons8.com/color/48/webflow.png" alt="webflow" 
+                     class="h-16 w-16 pointer-events-none"> <!-- Empêche le hover d'affecter l'image -->
+                <p class="mt-4 text-gray-800 group-hover:text-white text-lg font-bold">99%</p>
+                <p class="text-sm text-gray-600 group-hover:text-white mt-1">Webflow</p>
+              </div>
+            </div>
+            
+  
+            <div class="group relative bg-gray-200 rounded-lg p-6 hover:bg-blue-600 transition-all">
+              <div class="flex flex-col items-center">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" 
+                     alt="React Icon" class="h-16 w-16 group-hover:filter group-hover:brightness-75">
+                <p class="mt-4 text-gray-800 group-hover:text-white text-lg font-bold">89%</p>
+                <p class="text-sm text-gray-600 group-hover:text-white mt-1">ReactJS</p>
+              </div>
+            </div>
+
+            <div class="group relative bg-gray-200 rounded-lg p-6 hover:bg-blue-600 transition-all">
+              <div class="flex flex-col items-center">
+                <img src="https://img.icons8.com/fluency/48/laravel.png" alt="laravel" class="h-16 w-16 group-hover:filter group-hover:brightness-75">
+                <p class="mt-4 text-gray-800 group-hover:text-white text-lg font-bold">75%</p>
+                <p class="text-sm text-gray-600 group-hover:text-white mt-1">Laravel</p>
+              </div>
+            </div>
+
+            <div class="group relative bg-gray-200 rounded-lg p-6 hover:bg-blue-600 transition-all">
+              <div class="flex flex-col items-center">
+                <img src="https://img.icons8.com/color/48/bootstrap--v2.png" alt="bootstrap--v2" class="h-16 w-16 group-hover:filter group-hover:brightness-75">
+                <p class="mt-4 text-gray-800 group-hover:text-white text-lg font-bold">90%</p>
+                <p class="text-sm text-gray-600 group-hover:text-white mt-1">Bootstrap</p>
+              </div>
+            </div>
+
+            <div class="group relative bg-gray-200 rounded-lg p-6 hover:bg-blue-600 transition-all">
+              <div class="flex flex-col items-center">
+                <img src="https://img.icons8.com/color/48/flutter.png" alt="flutter" class="h-16 w-16 group-hover:filter group-hover:brightness-75">
+                <p class="mt-4 text-gray-800 group-hover:text-white text-lg font-bold">67%</p>
+                <p class="text-sm text-gray-600 group-hover:text-white mt-1">Flutter</p>
+              </div>
+            </div>
+
+            <div class="group relative bg-gray-200 rounded-lg p-6 hover:bg-blue-600 transition-all">
+              <div class="flex flex-col items-center">
+                <img src="https://img.icons8.com/fluency/48/vuejs.png" alt="vuejs" class="h-16 w-16 group-hover:filter group-hover:brightness-75">
+                <p class="mt-4 text-gray-800 group-hover:text-white text-lg font-bold">79%</p>
+                <p class="text-sm text-gray-600 group-hover:text-white mt-1">VueJS</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="flex-shrink-0 w-full px-6 md:px-16 lg:px-24">
+          <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
+
+            <div class="group relative bg-gray-200 rounded-lg p-6 hover:bg-blue-600 transition-all">
+              <div class="flex flex-col items-center">
+                <img src="img/strapi.png" alt="vuejs" class="h-16 w-16 group-hover:filter group-hover:brightness-75">
+                <p class="mt-4 text-gray-800 group-hover:text-white text-lg font-bold">69%</p>
+                <p class="text-sm text-gray-600 group-hover:text-white mt-1">Strapi</p>
+              </div>
+            </div>
+
+            <div class="group relative bg-gray-200 rounded-lg p-6 hover:bg-blue-600 transition-all">
+              <div class="flex flex-col items-center">
+                <img src="https://img.icons8.com/color/48/git.png" alt="git" class="h-16 w-16 group-hover:filter group-hover:brightness-75">
+                <p class="mt-4 text-gray-800 group-hover:text-white text-lg font-bold">80%</p>
+                <p class="text-sm text-gray-600 group-hover:text-white mt-1">Git</p>
+              </div>
+            </div>
+
+            <div class="group relative bg-gray-200 rounded-lg p-6 hover:bg-blue-600 transition-all">
+              <div class="flex flex-col items-center">
+                <img src="https://img.icons8.com/fluency/48/mysql-logo.png" alt="mysql-logo" class="h-16 w-16 group-hover:filter group-hover:brightness-75">
+                <p class="mt-4 text-gray-800 group-hover:text-white text-lg font-bold">77%</p>
+                <p class="text-sm text-gray-600 group-hover:text-white mt-1">MySQL</p>
+              </div>
+            </div>
+
+            <div class="group relative bg-gray-200 rounded-lg p-6 hover:bg-blue-600 transition-all">
+              <div class="flex flex-col items-center">
+                <img src="https://img.icons8.com/fluency/48/maria-db.png" alt="maria-db" class="h-16 w-16 group-hover:filter group-hover:brightness-75">
+                <p class="mt-4 text-gray-800 group-hover:text-white text-lg font-bold">78%</p>
+                <p class="text-sm text-gray-600 group-hover:text-white mt-1">MariaDB</p>
+              </div>
+            </div>
+
+            <div class="group relative bg-gray-200 rounded-lg p-6 hover:bg-blue-600 transition-all">
+              <div class="flex flex-col items-center">
+                <img src="img/react-native-logo-square.webp" alt="React native" class="h-16 w-16 group-hover:filter group-hover:brightness-75">
+                <p class="mt-4 text-gray-800 group-hover:text-white text-lg font-bold">80%</p>
+                <p class="text-sm text-gray-600 group-hover:text-white mt-1">React Native</p>
+              </div>
+            </div>
+
+            <div class="group relative bg-gray-200 rounded-lg p-6 hover:bg-blue-600 transition-all">
+              <div class="flex flex-col items-center">
+                <img src="https://img.icons8.com/color/48/python--v1.png" alt="python--v1" class="h-16 w-16 group-hover:filter group-hover:brightness-75">
+                <p class="mt-4 text-gray-800 group-hover:text-white text-lg font-bold">50%</p>
+                <p class="text-sm text-gray-600 group-hover:text-white mt-1">Python</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Slide 1 jumeau-->
+        <div class="flex-shrink-0 w-full px-6 md:px-16 lg:px-24">
+          <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
+
+            <div class="group relative bg-gray-200 rounded-lg p-6 hover:bg-blue-600 transition-all">
+              <div class="flex flex-col items-center">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" 
+                     alt="HTML Icon" class="h-16 w-16">
+                <p class="mt-4 text-gray-800 text-lg font-bold group-hover:text-white">95%</p>
+                <p class="text-sm text-gray-600 mt-1 group-hover:text-white">HTML</p>
+              </div>
+            </div>
+  
+            <div class="group relative bg-gray-200 rounded-lg p-6 hover:bg-blue-600 transition-all">
+              <div class="flex flex-col items-center">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/CSS3_logo_and_wordmark.svg" 
+                     alt="CSS Icon" class="h-16 w-16 group-hover:filter group-hover:brightness-75">
+                <p class="mt-4 text-gray-800 group-hover:text-white text-lg font-bold">88%</p>
+                <p class="text-sm text-gray-600 group-hover:text-white mt-1">CSS3</p>
+              </div>
+            </div>
+  
+            <div class="group relative bg-gray-200 rounded-lg p-6 hover:bg-blue-600 transition-all">
+              <div class="flex flex-col items-center">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png" 
+                     alt="JS Icon" class="h-16 w-16 group-hover:filter group-hover:brightness-75">
+                <p class="mt-4 text-gray-800 group-hover:text-white text-lg font-bold">90%</p>
+                <p class="text-sm text-gray-600 group-hover:text-white mt-1">JavaScript</p>
+              </div>
+            </div>
+
+            <div class="group relative bg-gray-200 rounded-lg p-6 hover:bg-blue-600 transition-all">
+              <div class="flex flex-col items-center">
+                <img src="https://img.icons8.com/dusk/64/php-logo.png"
+                     alt="PHP Icon" class="h-16 w-16 group-hover:filter group-hover:brightness-75">
+                <p class="mt-4 text-gray-800 group-hover:text-white text-lg font-bold">75%</p>
+                <p class="text-sm text-gray-600 group-hover:text-white mt-1">PHP</p>
+              </div>
+            </div>
+
+            <div class="group relative bg-gray-200 rounded-lg p-6 hover:bg-blue-600 transition-all">
+              <div class="flex flex-col items-center">
+                <img src="https://img.icons8.com/color/48/tailwind_css.png" alt="tailwind_css" class="h-16 w-16 group-hover:filter group-hover:brightness-75">
+                <p class="mt-4 text-gray-800 group-hover:text-white text-lg font-bold">90%</p>
+                <p class="text-sm text-gray-600 group-hover:text-white mt-1">TailWind CSS</p>
+              </div>
+            </div>
+
+            <div class="group relative bg-gray-200 rounded-lg p-6 hover:bg-blue-600 transition-all">
+              <div class="flex flex-col items-center">
+                <img src="https://img.icons8.com/color/48/wordpress.png" alt="wordpress" class="h-16 w-16 group-hover:filter group-hover:brightness-75">
+                <p class="mt-4 text-gray-800 group-hover:text-white text-lg font-bold">80%</p>
+                <p class="text-sm text-gray-600 group-hover:text-white mt-1">Wordpress</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+  
+      <!-- Navigation Dots -->
+      <div class="flex justify-center mt-6 space-x-2">
+        <button class="w-4 h-4 rounded-full bg-gray-400 hover:bg-blue-500" onclick="moveToSlide(0)"></button>
+        <button class="w-4 h-4 rounded-full bg-gray-400 hover:bg-blue-500" onclick="moveToSlide(1)"></button>
+        <button class="w-4 h-4 rounded-full bg-gray-400 hover:bg-blue-500" onclick="moveToSlide(2)"></button>
+      </div>
+
+    </div>
+  </section>
+  
+  <section class="mt-16 bg-blue-50 dark:bg-black pt-10">
+
+    <!-- Titre de la section -->
+    <div class="text-center mb-8 mt-10">
+      <h2 class="mb-6 font-bold text-5xl md:text-6xl mt-6 leading-tight bg-gradient-to-r from-blue-400 via-blue-600 to-blue-800 bg-clip-text text-transparent dark:from-blue-800 dark:via-blue-500 dark:to-blue-400">
+        Ils m'ont fait confiance
+      </h2>
+      <p class="text-gray-600 dark:text-white">Donner aux autres les moyens de s'engager dans un nouveau voyage numérique avec mes supers services</p>
+    </div>
+
+    <div class=" py-12">
+    
+      <!-- Grille de témoignages -->
+      <div class="container mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 px-4">
+        <!-- Carte Témoignage 1 -->
+        <div class="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-6">
+          <div class="flex items-center space-x-4 mb-4">
+            <!-- Logo -->
+            <img src="img/Q.jpg" alt="Logo" class="w-12 h-12">
+            <!-- Nom de l'entreprise -->
+            <h3 class="text-gray-800 dark:text-white font-bold">QUENIUM</h3>
+          </div>
+          <!-- Image et contenu -->
+          <div class="flex items-center space-x-4">
+            <!-- Image de la personne -->
+            <img src="img/11.JPG" alt="Photo" class="w-16 h-16 rounded-full object-cover">
+            <!-- Texte -->
+            <div>
+              <p class="text-gray-600 dark:text-white italic mb-2">
+                "Mardoché N'goran est un developpeur de génie, il aide vraiment mon entreprise en apportant de la valeur à mon entreprise."
+              </p>
+              <h4 class="text-blue-700 dark:text-blue-500 font-bold">MG</h4>
+              <p class="text-gray-500 dark:text-gray-300 text-sm">Senior Software Dev, Cosmic Sport</p>
+            </div>
+          </div>
+        </div>
+    
+        <!-- Carte Témoignage 2 -->
+        <div class="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-6">
+          <div class="flex items-center space-x-4 mb-4">
+            <!-- Logo -->
+            <img src="img/atre-btp.png" alt="Logo" class="w-16 h-12">
+            <!-- Nom de l'entreprise -->
+            <h3 class="text-gray-800 dark:text-white font-bold">ATRÊ IMMOBILIER</h3>
+          </div>
+          <!-- Image et contenu -->
+          <div class="flex items-center space-x-4">
+            <!-- Image de la personne -->
+            <img src="img/mon papa.jpeg" alt="Photo" class="w-16 h-16 rounded-full object-cover">
+            <!-- Texte -->
+            <div>
+              <p class="text-gray-600 dark:text-white italic mb-2">
+                "Mardoché N'goran est un developpeur de génie, il aide vraiment mon entreprise en apportant de la valeur à mon entreprise."
+              </p>
+              <h4 class="text-blue-700 dark:text-blue-500 font-bold">Mian Kouadio</h4>
+              <p class="text-gray-500 dark:text-gray-300 text-sm">SEO Specialist, Atrê Immobilier</p>
+            </div>
+          </div>
+        </div>
+    
+        <!-- Carte Témoignage 3 -->
+        <div class="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-6">
+          <div class="flex items-center space-x-4 mb-4">
+            <!-- Logo -->
+            <img src="img/images.png" alt="Logo" class="w-12 h-12">
+            <!-- Nom de l'entreprise -->
+            <h3 class="text-gray-800 dark:text-white font-bold">TOUNZOUET</h3>
+          </div>
+          <!-- Image et contenu -->
+          <div class="flex items-center space-x-4">
+            <!-- Image de la personne -->
+            <img src="img/2 copie.jpg" alt="Photo" class="w-16 h-16 rounded-full object-cover">
+            <!-- Texte -->
+            <div>
+              <p class="text-gray-600 dark:text-white italic mb-2">
+                "Mardoché N'goran est un developpeur de génie, il aide vraiment mon entreprise en apportant de la valeur à mon entreprise."
+              </p>
+              <h4 class="text-blue-700 dark:text-blue-500 font-bold">Sarah Connor</h4>
+              <p class="text-gray-500 dark:text-gray-300 text-sm">Manager, Example Co.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    
+    </div>
+    
+
+  </section>
+
+  <section class="mt-16 px-4 mb-32">
+    <div class="container grid grid-cols-1 md:grid-cols-2 gap-8 pl-6">
+
+      <div class="pt-6 pb-6 bg-blue-50 dark:bg-gray-800 rounded-3xl ml-4">
+
+        <div>
+          <h2 class="text-center mb-2 font-bold text-2xl md:text-4xl mt-6 leading-tight bg-gradient-to-r from-blue-400 via-blue-600 to-blue-800 bg-clip-text text-transparent dark:from-blue-800 dark:via-blue-500 dark:to-blue-400">
+            Travaillons ensemble !
+          </h2>
+          <p class="text-left max-w-md sm:max-w-lg sm:text-center mx-auto text-base sm:text-lg text-gray-700 mb-6 sm:mb-8 dark:text-white leading-relaxed">
+            Je conçois et code des choses magnifiquement simples et j’aime ce que je fais. C'est simple comme ça !
+          </p> 
+          
+        </div>
+  
+
+        <form class="max-w-md mx-auto">
+          <div class="relative z-0 w-full mb-5 group">
+              <input type="email" name="floating_email" id="floating_email" class="block py-2.5 px-0 w-full text-sm text-gray-900 bg-transparent border-0 border-b-2 border-gray-300 appearance-none dark:text-white dark:border-gray-600 dark:focus:border-blue-500 focus:outline-none focus:ring-0 focus:border-blue-600 peer" placeholder=" " required />
+              <label for="floating_email" class="peer-focus:font-medium absolute text-sm text-gray-500 dark:text-gray-400 duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 rtl:peer-focus:translate-x-1/4 rtl:peer-focus:left-auto peer-focus:text-blue-600 peer-focus:dark:text-blue-500 peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6">Adresse Email</label>
+          </div>
+          
+         
+          <div class="grid md:grid-cols-2 md:gap-6">
+            <div class="relative z-0 w-full mb-5 group">
+                <input type="text" name="floating_first_name" id="floating_first_name" class="block py-2.5 px-0 w-full text-sm text-gray-900 bg-transparent border-0 border-b-2 border-gray-300 appearance-none dark:text-white dark:border-gray-600 dark:focus:border-blue-500 focus:outline-none focus:ring-0 focus:border-blue-600 peer" placeholder=" " required />
+                <label for="floating_first_name" class="peer-focus:font-medium absolute text-sm text-gray-500 dark:text-gray-400 duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 rtl:peer-focus:translate-x-1/4 peer-focus:text-blue-600 peer-focus:dark:text-blue-500 peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6">Nom</label>
+            </div>
+            <div class="relative z-0 w-full mb-5 group">
+                <input type="text" name="floating_last_name" id="floating_last_name" class="block py-2.5 px-0 w-full text-sm text-gray-900 bg-transparent border-0 border-b-2 border-gray-300 appearance-none dark:text-white dark:border-gray-600 dark:focus:border-blue-500 focus:outline-none focus:ring-0 focus:border-blue-600 peer" placeholder=" " required />
+                <label for="floating_last_name" class="peer-focus:font-medium absolute text-sm text-gray-500 dark:text-gray-400 duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 rtl:peer-focus:translate-x-1/4 peer-focus:text-blue-600 peer-focus:dark:text-blue-500 peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6">Prénom(s)</label>
+            </div>
+          </div>
+
+          <div class="grid md:grid-cols-2 md:gap-6">
+            <div class="relative z-0 w-full mb-5 group">
+                <input type="tel" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" name="floating_phone" id="floating_phone" class="block py-2.5 px-0 w-full text-sm text-gray-900 bg-transparent border-0 border-b-2 border-gray-300 appearance-none dark:text-white dark:border-gray-600 dark:focus:border-blue-500 focus:outline-none focus:ring-0 focus:border-blue-600 peer" placeholder=" " required />
+                <label for="floating_phone" class="peer-focus:font-medium absolute text-sm text-gray-500 dark:text-gray-400 duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 rtl:peer-focus:translate-x-1/4 peer-focus:text-blue-600 peer-focus:dark:text-blue-500 peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6">Numéro (+225 0734567890)</label>
+            </div>
+            <div class="relative z-0 w-full mb-5 group">
+                <input type="text" name="floating_company" id="floating_company" class="block py-2.5 px-0 w-full text-sm text-gray-900 bg-transparent border-0 border-b-2 border-gray-300 appearance-none dark:text-white dark:border-gray-600 dark:focus:border-blue-500 focus:outline-none focus:ring-0 focus:border-blue-600 peer" placeholder=" " required />
+                <label for="floating_company" class="peer-focus:font-medium absolute text-sm text-gray-500 dark:text-gray-400 duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 rtl:peer-focus:translate-x-1/4 peer-focus:text-blue-600 peer-focus:dark:text-blue-500 peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6">Entreprise (Ex. Google)</label>
+            </div>
+          </div>
+
+          <div class="mb-6 relative z-0 w-full group">
+            <select id="services" class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500">
+
+              <option>Choix du service</option>
+              <option>Application Web</option>
+              <option>Site Web</option>
+              <option>Application mobile</option>
+              <option>Refonte de site</option>
+            </select>
+          </div>
+
+          <div class="mb-6">
+            <textarea id="message" rows="4" class="block p-2.5 w-full text-sm text-gray-900 bg-gray-50 rounded-lg border border-gray-300 focus:ring-blue-500 focus:border-blue-500 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500" placeholder="Votre message..."></textarea>          
+          </div>
+
+  
+
+          <button type="submit" class="text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 font-medium rounded-lg text-sm w-full sm:w-auto px-5 py-2.5 text-center dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800">Envoyer</button>
+        </form>
+
+      </div>
+
+      <div class="pt-36">
+
+        <div class="flex pl-24 mt-10">
+
+          <div class="mt-8">
+            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor" style="color: rgb(30 58 138);" class="bi bi-telephone-inbound-fill" viewBox="0 0 16 16">
+              <path fill-rule="evenodd" d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877zM15.854.146a.5.5 0 0 1 0 .708L11.707 5H14.5a.5.5 0 0 1 0 1h-4a.5.5 0 0 1-.5-.5v-4a.5.5 0 0 1 1 0v2.793L15.146.146a.5.5 0 0 1 .708 0"/>
+            </svg>
+          </div>
+          
+          
+          <div class="flex flex-col justify-between p-4 leading-normal">
+            <p class="mb-2 font-normal text-gray-700 dark:text-gray-400">Phone</p>
+            <h5 class="mb-2 text-xl font-bold tracking-tight text-blue-700 dark:text-blue-400">+225 07 79 85 12 43</h5>
+          </div>
+        </div>
+
+        <div class="flex pl-24">
+
+          <div class="mt-8">
+            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" style="color: rgb(30 58 138);" fill="currentColor" class="bi bi-envelope-at-fill" viewBox="0 0 16 16">
+              <path d="M2 2A2 2 0 0 0 .05 3.555L8 8.414l7.95-4.859A2 2 0 0 0 14 2zm-2 9.8V4.698l5.803 3.546zm6.761-2.97-6.57 4.026A2 2 0 0 0 2 14h6.256A4.5 4.5 0 0 1 8 12.5a4.49 4.49 0 0 1 1.606-3.446l-.367-.225L8 9.586zM16 9.671V4.697l-5.803 3.546.338.208A4.5 4.5 0 0 1 12.5 8c1.414 0 2.675.652 3.5 1.671"/>
+              <path d="M15.834 12.244c0 1.168-.577 2.025-1.587 2.025-.503 0-1.002-.228-1.12-.648h-.043c-.118.416-.543.643-1.015.643-.77 0-1.259-.542-1.259-1.434v-.529c0-.844.481-1.4 1.26-1.4.585 0 .87.333.953.63h.03v-.568h.905v2.19c0 .272.18.42.411.42.315 0 .639-.415.639-1.39v-.118c0-1.277-.95-2.326-2.484-2.326h-.04c-1.582 0-2.64 1.067-2.64 2.724v.157c0 1.867 1.237 2.654 2.57 2.654h.045c.507 0 .935-.07 1.18-.18v.731c-.219.1-.643.175-1.237.175h-.044C10.438 16 9 14.82 9 12.646v-.214C9 10.36 10.421 9 12.485 9h.035c2.12 0 3.314 1.43 3.314 3.034zm-4.04.21v.227c0 .586.227.8.581.8.31 0 .564-.17.564-.743v-.367c0-.516-.275-.708-.572-.708-.346 0-.573.245-.573.791"/>
+            </svg>
+          </div>
+          
+          
+          <div class="flex flex-col justify-between p-4 leading-normal">
+            <p class="mb-2 font-normal text-gray-700 dark:text-gray-400">Email</p>
+            <h5 class="mb-2 text-xl font-bold tracking-tight text-blue-700 dark:text-blue-400">+225 07 79 85 12 43</h5>
+          </div>
+        </div>
+
+        <div class="flex pl-24">
+
+          <div class="mt-8">
+            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" style="color: rgb(30 58 138);" fill="currentColor" class="bi bi-geo-alt-fill" viewBox="0 0 16 16">
+              <path d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10m0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6"/>
+            </svg>
+          </div>
+          
+          
+          <div class="flex flex-col justify-between p-4 leading-normal">
+            <p class="mb-2 font-normal text-gray-700 dark:text-gray-400">Adresse</p>
+            <h5 class="mb-2 text-xl font-bold tracking-tight text-blue-700 dark:text-blue-400">+225 07 79 85 12 43</h5>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="bg-blue-300 rounded-lg shadow dark:bg-black m-y-4">
+    <div class="w-full max-w-screen-xl mx-auto p-4 md:py-8">
+        <div class="sm:flex sm:items-center sm:justify-between">
+            <a href="index.html" class="flex items-center mb-4 sm:mb-0 space-x-3 rtl:space-x-reverse">
+                <img src="img/logo.svg" class="h-10" alt="Flowbite Logo" />
+                <span class="self-center text-2xl font-semibold whitespace-nowrap dark:text-white">N'Goran</span>
+            </a>
+            <ul class="flex flex-wrap items-center mb-6 text-sm font-medium text-gray-800 sm:mb-0 dark:text-gray-400">
+                <li>
+                    <a href="#" class="hover:underline me-4 md:me-6">À propos</a>
+                </li>
+                <li>
+                    <a href="#" class="hover:underline me-4 md:me-6">Services</a>
+                </li>
+                <li>
+                    <a href="#" class="hover:underline me-4 md:me-6">Portfolios</a>
+                </li>
+                <li>
+                    <a href="#" class="hover:underline">Contact</a>
+                </li>
+            </ul>
+        </div>
+        <hr class="my-6 border-gray-500 sm:mx-auto dark:border-gray-700 lg:my-8" />
+        <span class="block text-sm text-gray-800 sm:text-center dark:text-gray-400">© 2024 Marie-Grâce Mian. Tous droits réservés.</span>
+    </div>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
